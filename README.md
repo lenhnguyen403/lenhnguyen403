@@ -204,6 +204,13 @@
       <img src="https://giaang-github-readme-streak-stats.vercel.app?user=lenhnguyen403&theme=radical&hide_border=true&date_format=j%2Fn%5B%2FY%5D" alt="lenhnguyen403's Github Streak"/>
     </td>
   </tr>
+  <tr>
+    <td valign="top" colspan="2">
+      <p align="center">
+        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lenhnguyen403&theme=tokyonight" />
+      </p>
+    </td>
+  </tr>
 </table>
 
 ###
