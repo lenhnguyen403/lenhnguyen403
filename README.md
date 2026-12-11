@@ -208,7 +208,7 @@
   <tr>
     <td valign="top" colspan="2">
       <p align="center">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lenhnguyen403&theme=tokyonight" />
+        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lenhnguyen403&theme=radical&animation=rise" />
       </p>
     </td>
   </tr>
